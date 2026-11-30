@@ -48,13 +48,19 @@
       "player": 21306300,
       "outcome": "passed",
       "at": "2026-11-23T00:20:14Z"
+    },
+    {
+      "turn": 8,
+      "player": 52083007,
+      "outcome": "passed",
+      "at": "2026-11-30T01:23:33Z"
     }
   ],
-  "turn": 8,
-  "player": 52083007,
+  "turn": 9,
+  "player": 1392488,
   "phase": "proposing",
-  "started_at": "2026-11-23T00:20:14Z",
-  "deadline": "2026-11-30T00:20:14Z",
+  "started_at": "2026-11-30T01:23:33Z",
+  "deadline": "2026-12-07T01:23:33Z",
   "proposal": null,
   "winners": []
 }
